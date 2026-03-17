@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h2>HTML Forms</h2>
+
+    <form action="/destino.html" method="post">
+        <label for="fname">Nome:</label><br>
+        <input type="text" id="fname" name="fname" placeholder="Seu nome..."><br>
+
+        <label for="idade">Idade:</label><br>
+        <input type="number" id="idade" name="lname" value="00"><br><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+    <p>Se você clicar no botão enviar, o formvai enviar os dados para a página chamada "/destino.html".</p>
+
+    <hr>
+
+    <form action="avaliarCurso">
+        <h2>Quanto voce está gostando do seu curso?</h2>
+        <label for="nota1">Nota 1</label> <input id="nota1" type="radio" name="questao1" value="1"> <br>
+        <label for="nota2">Nota 2</label> <input id="nota2" type="radio" name="questao1" value="2"> <br>
+        <label for="nota3">Nota 3</label> <input id="nota3" type="radio" name="questao1" value="3"> <br>
+        <label for="nota4">Nota 4</label> <input id="nota4" type="radio" name="questao1" value="4"> <br>
+        <label for="nota5">Nota 5</label> <input id="nota5" type="radio" name="questao1" value="5">
+
+        <input type="submit" value="Enviar">
+    </form>
+
+    <hr>
+
+    <form target="_blank">
+        <input type="checkbox" id="vehicle1" name="vehicle" value="Bike">
+        <label for="vehicle1"> I have a bike</label><br>
+        <input type="checkbox" id="vehicle2" name="vehicle" value="Car">
+        <label for="vehicle2"> I have a car</label><br>
+        <input type="checkbox" id="vehicle3" name="vehicle" value="Boat">
+        <label for="vehicle3"> I have a boat</label>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+    <a href="http://www.quixada.ufc.br" target="_blank">Este link me leva para uma nova janela!</a> <br>
+    <a href="http://www.quixada.ufc.br">Este link me MANTEM NA MESMA janela!</a>
+
+    <hr>
+
+    <form action="algumacoisa">
+        <input type="date" min="2000-01-01" max="2026-03-17" name="minhadata"> <br>
+        
+        <label for="meuemail">Email: </label><input id="meuemail" type="email" pattern="[Az]{10}\@alu.ufc.br"> <br>
+        <input type="file" name="meuarquivo"> <br>
+        
+        <input type="submit" value="Enviar">
+    </form>
+
+    <br><br><br><br><br><br><br><br><br><br>
+
+</body>
+
+</html>
