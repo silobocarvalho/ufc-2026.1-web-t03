@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        mark {
+            background-color: rgb(252, 28, 28);
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+        }
+
+        a {
+            background-color: aquamarine;
+            color: darkgoldenrod;
+        }
+
+        progress {
+            width: 50%;
+            height: 50px;
+            -webkit-appearance: none;
+
+        }
+
+        progress::-webkit-progress-bar {
+            background-color: #f3f3f3;
+        }
+
+        progress::-webkit-progress-value {
+            background-color: #4caf50;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Bem-vindo ao meu site</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h2>Notícia Principal</h2>
+            <p>Detalhes sobre a notícia...</p>
+        </article>
+
+        <article>
+            <h2>Título do Artigo</h2>
+            <p>Texto do artigo...</p>
+        </article>
+
+        <p>Este é um exemplo de texto em um paragrafo no <mark>html</mark> puro.</p>
+
+        <aside>
+            <label for="loading">Carregando dados...</label>
+            <progress id="loading" value="2" max="5"></progress>
+        </aside>
+        <br><br><br><br><br>
+        <article>
+            <form oninput="result.value=parseInt(a.value) + parseInt(b.value)">
+                <label for="a">Número 1:</label>
+                <input type="number" id="a" name="a" value="0">
+
+                <label for="b">Número 2:</label>
+                <input type="number" id="b" name="b" value="0">
+
+                <p>Resultado: <output name="result" for="a b">0</output></p>
+            </form>
+        </article>
+
+        <article>
+            <details>
+                <summary>Capítulo 1: Introdução à Programação</summary>
+                <p>Este capítulo cobre os conceitos básicos de lógica e linguagens de programação.</p>
+                <p>Este capítulo cobre os conceitos básicos de lógica e linguagens de programação.</p>
+                <p>Este capítulo cobre os conceitos básicos de lógica e linguagens de programação.</p>
+
+                <details>
+                    <summary>Seção 1.1: O que é um algoritmo?</summary>
+                    <p>Um algoritmo é uma sequência de passos para resolver um problema.</p>
+                </details>
+                <details>
+                    <summary>Seção 1.2: Linguagens de programação populares</summary>
+                    <p>Python, JavaScript, Java e C++ são exemplos de linguagens amplamente usadas.</p>
+                </details>
+
+            </details>
+
+
+        </article>
+
+    </main>
+
+
+
+</body>
+
+<br><br><br><br><br><br><br><br><br><br><br>
+
+</html>
