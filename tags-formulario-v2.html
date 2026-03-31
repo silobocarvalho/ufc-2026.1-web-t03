@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <noscript>
+    <p style="color: red;">Aviso: Este site requer JavaScript para funcionar corretamente. Por favor, ative-o no seu navegador.</p>
+  </noscript>
+
+</head>
+
+<body>
+    <form action="algumlugar/aqui">
+        <label for="corparede">Selecione a cor da parede: </label>
+        <input id="corparede" type="color">
+
+        <hr>
+
+        <label for="mesconsulta">Selecione o mês da sua consulta: </label>
+        <input id="mesconsulta" type="month">
+
+        <hr>
+
+        <label for="semanaconsulta">Selecione a semana da sua consulta: </label>
+        <input id="semanaconsulta" type="week">
+
+        <hr>
+
+        <label for="horarioconsulta">Selecione o horário da sua consulta: </label>
+        <input id="horarioconsulta" type="time" min="00:00:00" max="23:59:59">
+
+        <hr>
+
+        <label for="fotopaciente">Insira a URL da sua foto: </label>
+        <input id="fotopaciente" type="url">
+        <hr>
+
+        <input type="Submit" value="Enviar">
+    </form>
+
+    <hr>
+
+    <input list="browsers" name="browser">
+    <datalist id="browsers">
+        <option value="Chrome">
+        <option value="Firefox">
+        <option value="Safari">
+        <option value="Edge">
+    </datalist>
+    <br>
+    <label>Nível Açude Cedro: </label>
+    <meter value="70" min="0" max="100">23%</meter>
+
+    <hr>
+
+    <form action="/processar-hobbies" method="post">
+        <label for="hobbies">Escolha seus hobbies favoritos:</label>
+        <br>
+        <select id="hobbies" name="hobbies" multiple size="3">
+            <option value="musica">Música</option>
+            <option value="esportes">Esportes</option>
+            <option value="viagem">Viagem</option>
+            <option value="leitura">Leitura</option>
+            <option value="cozinhar">Cozinhar</option>
+            <option value="jogos">Jogos</option>
+        </select>
+
+        <br><br>
+        <button type="submit">Enviar</button>
+    </form>
+
+
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+</body>
+
+</html>
