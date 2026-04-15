@@ -1,0 +1,89 @@
+ 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio CSS: Transparência sem Transition</title>
+    <style>
+        /* PARTE 1: ESTRUTURA E FUNDO (Conceitos: background-image, background-attachment) */
+        body {
+            /* URL de uma imagem de fundo de alta resolução */
+            background-image: url('https://picsum.photos/1920/1080'); 
+            /* background-attachment: fixed (Slide 45) */
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            margin: 0;
+            padding-top: 50px; /* Adiciona espaço no topo */
+            font-family: Arial, sans-serif;
+            color: #fff;
+            text-align: center; /* Centraliza o texto e elementos inline-block */
+        }
+
+        /* Container para agrupar e centralizar o bloco principal (Conceito: margin: auto - Slide 125) */
+        #container {
+            width: 60%; 
+            margin: 50px auto; 
+        }
+        
+        /* PARTE 2: CAMADAS RGBA (Conceitos: Seletores, width, height, rgba() - Slides 11, 42) */
+        .layer {
+            height: 100px;
+            margin: 15px auto; /* Centraliza a div no container */
+            line-height: 100px; /* Centraliza o texto verticalmente */
+            font-size: 1.2em;
+            font-weight: bold;
+            border: 2px solid white;
+            /* A opacidade é controlada apenas pela cor de fundo RGBA */
+        }
+
+        /* Camadas com opacidade decrescente */
+        #layer1 {
+            width: 450px;
+            background-color: rgba(66, 133, 244, 0.9); /* Opacidade 90% */
+        }
+
+        #layer2 {
+            width: 350px;
+            background-color: rgba(66, 133, 244, 0.6); /* Opacidade 60% */
+        }
+
+        #layer3 {
+            width: 250px;
+            background-color: rgba(66, 133, 244, 0.3); /* Opacidade 30% */
+        }
+
+        #layer4 {
+            width: 150px;
+            background-color: rgba(66, 133, 244, 0.1); /* Opacidade 10% */
+        }
+
+        /* EFEITO HOVER: Inverte a Opacidade (Conceito: Pseudo-classe :hover - Slide 77/152) */
+        #layer1:hover {
+            background-color: rgba(66, 133, 244, 0.1);
+        }
+
+        #layer2:hover {
+            background-color: rgba(66, 133, 244, 0.4);
+        }
+
+        #layer3:hover {
+            background-color: rgba(66, 133, 244, 0.7);
+        }
+
+        #layer4:hover {
+            background-color: rgba(66, 133, 244, 0.9);
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="layer" id="layer1">Opacidade 90%</div>
+        <div class="layer" id="layer2">Opacidade 60%</div>
+        <div class="layer" id="layer3">Opacidade 30%</div>
+        <div class="layer" id="layer4">Opacidade 10%</div>
+    </div>
+</body>
+</html> 
+
+

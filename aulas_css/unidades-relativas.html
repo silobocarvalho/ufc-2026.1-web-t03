@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <span>texto span usando o mesmo tamanho da div, seu pai</span>
+        <p>texto de exemplo para a tag p com tamanho herdado do body</p>
+
+        <ul>
+            <li>Item 1
+                <ol>
+                    <li>outro item maior</li>
+                    <li>outro item maior</li>
+                </ol>
+            </li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ul>
+    </div>
+    <hr>
+
+    <div id="div1">
+        <div id="div2"></div>
+    </div>
+    
+
+    <br><br><br><br><br><br><br><br><br>
+    <br><br><br><br><br><br><br><br><br>
+
+</body>
+
+<style>
+div{
+    font-size: 22px;
+}
+p{
+    font-size: 1.3em; /* 1.5 vezes o tamanho do elemento pai (div) */
+}
+ul{
+    font-size: 1.2em;
+}
+li{
+    font-size: 1.2em;
+}
+#div1{
+    background-color: darkcyan;
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+}
+#div2{
+    background-color: brown;
+    display: inline-block;
+    width: 20%;
+    height: 70%;
+}
+
+body{
+    border: 3px solid blue;
+}
+</style>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; background: #f0f0f0; }
+
+        /* 1. HEADER FIXO (Camada Intermediária) */
+        .header {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%;
+            height: 60px;
+            background: #2d3436;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+            /* Z-INDEX 10: Fica acima do texto, mas abaixo do modal */
+            z-index: 10;
+        }
+
+        /* 2. OVERLAY (O fundo escuro do modal) */
+        .overlay {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            /* Z-INDEX 99: Fica acima do header e de tudo na página */
+            z-index: 99;
+        }
+
+        /* 3. MODAL (O conteúdo na frente de tudo) */
+        .modal {
+            position: fixed;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            width: 300px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            /* Z-INDEX 100: O número mais alto, vence a disputa visual */
+            z-index: 100;
+        }
+
+        .content { margin-top: 80px; }
+    </style>
+</head>
+<body>
+
+    <header class="header">Minha Barra de Navegação (z-index: 10)</header>
+
+    <div class="content">
+        <h1>Conteúdo da Página</h1>
+        <p>Este texto está no fluxo normal. Ele fica por baixo do header e do modal.</p>
+        <p>O z-index padrão é "auto" (que costuma agir como 0).</p>
+    </div>
+
+    <div class="overlay"></div>
+    <div class="modal">
+        <h2>Aviso Importante!</h2>
+        <p>Eu tenho z-index 100, por isso estou na frente de todos.</p>
+        <button onclick="document.querySelector('.modal').style.display='none'; document.querySelector('.overlay').style.display='none';">
+            Entendido
+        </button>
+    </div>
+
+    <div style="background-color: yellow; width: 100px; height: 100px; position: relative; z-index: 100;"></div>
+
+</body>
+</html>
