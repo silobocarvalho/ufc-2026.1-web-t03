@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>Elemento tamanho normal</div>
+
+    <div id="transformed">Transformed element</div>
+</body>
+
+<style>
+
+div {
+  border: solid red;
+  width: 200px;
+  height: 200px;
+  transition: transform 1s ease;
+}
+
+div:hover {
+  transform: skew(-30deg);
+}
+
+div:active {
+  transform: skew(30deg);
+}
+
+
+</style>
+
+</html>
