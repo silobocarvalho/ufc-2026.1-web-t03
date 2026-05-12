@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="imgPokemon" src="imgs/squirtle.jpg" class="card" onclick="evoluirPokemon()">
+</body>
+<style>
+.card{
+    border: 2px solid blue;
+    width: 200px;
+    height: 200px;
+}
+</style>
+
+<script>
+    let srcsPokemons = ['imgs/squirtle.jpg', 'imgs/wartortle.jpg', 'imgs/blastoise.jpg']
+    let pokemonAtual = 0;
+    
+    function evoluirPokemon(){
+        //alert('O Pokemon vai evoluir!');
+        let imgHtmlPokemon = document.getElementById("imgPokemon");
+    
+        pokemonAtual++;
+        
+        if(pokemonAtual == 3){
+            pokemonAtual = 0;
+        }
+
+        imgHtmlPokemon.src = srcsPokemons[pokemonAtual]; 
+        
+        console.log(pokemonAtual)
+   
+}
+</script>
+</html>
