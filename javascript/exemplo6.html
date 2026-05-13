@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    let notasAlunosPresentes = [7, 9, 4, 3, 1];
+    console.log(notasAlunosPresentes);
+
+    let novasNotas = notasAlunosPresentes.map( num => {
+        return (num + 1)
+    } );
+
+    console.log(novasNotas)
+
+    console.log("-------------------------")
+
+    let alunosNotaBaixa = notasAlunosPresentes.filter( nota => {
+        return nota < 7
+    } )
+
+    console.log(alunosNotaBaixa)
+
+    console.log("-------------------------")
+
+    let somaNotas = notasAlunosPresentes.reduce( (somador, nota) => {
+        return somador += nota;
+    }, 0)
+
+
+    console.log("Soma das notas: " + somaNotas);
+    console.log("Media das notas: " + somaNotas/notasAlunosPresentes.length);
+    
+</script>
+</html>

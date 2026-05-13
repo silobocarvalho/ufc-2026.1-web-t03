@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>]
+<script>
+    let aluno = {
+        "nome": 'Sidartha',
+        "curso": "CC",
+        "endereco": {
+            "rua": "Rua do Cedro",
+            "numero": null
+        }
+    }
+
+    let numeroUsuario = aluno?.endereco?.numero ?? "Usuario sem numero cadastrado!";
+    if(aluno != null){
+        if(aluno.endereco != null){
+            if(aluno.endereco.numero != null){
+                numeroUsuario = aluno.endereco.numero;
+            }
+        }
+    }
+    console.log(numeroUsuario);
+
+</script>
+</html>
