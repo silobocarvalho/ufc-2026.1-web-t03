@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+    .card{
+        border: 5px solid blue;
+        width: 200px;
+        height: 200px;
+    }
+    .evoluido{
+        border: 8px dashed red;
+    }
+    .oculto{
+        display: none;
+    }
+</style>
+
+</head>
+<body>
+    <img id="pokemon">
+    <br><br>
+    <button onclick="resgatarPokemon()">Resgatar Pokemon</button>
+    <br><br>
+    <button onclick="evoluir()">Evoluir</button>
+    <br><br>
+    <p id="meup" class="oculto" style=" display: none;">Meu texto P que está oculto!</p>
+    <button onclick="mostrar()">Mostrar conteudo</button>
+    
+</body>
+
+
+
+<script>
+    function resgatarPokemon(){
+        let imgPokemonHtml = document.getElementById("pokemon");
+        imgPokemonHtml.src = "imgs/squirtle.jpg";
+
+        imgPokemonHtml.classList.add("card");
+
+    }
+
+    function evoluir(){
+        let imgPokemonHtml = document.getElementById("pokemon");
+        imgPokemonHtml.src = "imgs/blastoise.jpg";
+        imgPokemonHtml.classList.toggle("evoluido");
+    }
+    function mostrar(){
+        let meuPHtml = document.getElementById("meup").textContent;
+        alert(meuPHtml);
+    }
+</script>
+
+</html>
