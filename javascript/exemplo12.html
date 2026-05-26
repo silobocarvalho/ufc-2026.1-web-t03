@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    #containerPokemon{
+        /*display: flex;
+        flex-wrap: wrap; */
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+</style>
+</head>
+<body>
+    <div id="containerPokemon"></div>
+</body>
+
+<script>
+    let tagHtml = document.getElementsByTagName("html")[0];
+    let numPokemon = 1;
+    tagHtml.addEventListener( "click", () => {
+        let linkPokemon = `https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/${numPokemon}.png?raw=true`;
+        
+        let novoPokemon = document.createElement("img");
+        novoPokemon.src = linkPokemon;
+        //novoPokemon.style.width = "33%"
+        
+        let divPokemon = document.getElementById("containerPokemon");
+        divPokemon.appendChild(novoPokemon);
+
+        numPokemon++;
+
+    } )
+</script>
+</html>

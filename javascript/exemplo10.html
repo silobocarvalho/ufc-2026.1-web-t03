@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Calculadora de Somar</h1>
+    <input id="num1" type="text" placeholder="Número 1">
+    <br>
+    <input id="num2" type="text" placeholder="Número 2">
+
+    <p id="resultado"></p>
+
+</body>
+
+<script>
+    function calcular(){
+        let valorNum1 = parseFloat( document.getElementById("num1").value );
+        let valorNum2 = parseFloat( document.getElementById("num2").value );
+
+        document.getElementById("resultado").innerHTML = valorNum1 + valorNum2;
+    }
+
+
+    let num1Html = document.getElementById("num1");
+    num1Html.addEventListener( "change", () => {
+        calcular();
+    } )
+
+    let num2Html = document.getElementById("num2");
+    num2Html.addEventListener( "change", () => {
+        calcular();
+    } )
+
+</script>
+
+</html>

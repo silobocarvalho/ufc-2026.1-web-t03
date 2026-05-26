@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="equacao" placeholder="Equação...">
+    <button onclick="calcular()">Calcular!</button>
+    <p id="resultado"></p>
+</body>
+
+<script>
+    function calcular(){
+        let inputEquacao = document.getElementById("equacao").value;
+        console.log(inputEquacao)
+        document.getElementById("resultado").innerHTML = eval(inputEquacao);
+    }
+</script>
+</html>
