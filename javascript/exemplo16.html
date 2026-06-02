@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+        .card{
+            border: 5px solid green;
+            margin: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        img{
+            width: 200px;
+            height: 200px;
+        }
+        h3{
+            border: 2px solid red;
+        }
+    </style>
+
+</head>
+
+<body>
+
+</body>
+
+<script>
+
+    async function downloadDados() {
+        const URL = "https://hp-api.onrender.com/api/characters";
+        const respostaHTTP = await fetch(URL);
+        const personagensJson = await respostaHTTP.json();
+        
+        //Imagem, Nome, Nascimento e Casa
+        personagensJson.map( personagem => {
+            console.log(`Nome: ${personagem.name} | Casa: ${personagem.house} | Nascimento: ${personagem.yearOfBirth} | Imagem URL: ${personagem.image}`);
+            
+            const div = document.createElement("div");
+            const img = document.createElement("img");
+            const nome = document.createElement("h3");
+            const casa = document.createElement("h3");
+            const anoNascimento = document.createElement("h3");
+
+            div.classList.add("card");
+
+            img.src = personagem.image ? personagem.image : "imgs/ghost.jpg";
+            nome.innerHTML = personagem.name;
+            casa.innerHTML = personagem.house ? personagem.house : "Sem informação";
+            anoNascimento.innerHTML = personagem.yearOfBirth ? personagem.yearOfBirth : "Sem informação";
+
+
+            div.appendChild(img);
+            div.appendChild(nome);
+            div.appendChild(casa);
+            div.appendChild(anoNascimento);
+
+            document.body.appendChild(div);
+
+        } )
+    }
+
+    downloadDados();
+</script>
+
+</html>
